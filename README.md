@@ -19,7 +19,7 @@ Foreign residents in Japan are a dispersed minority community with shared prepar
 
 ## Demo & Links
 
-- **Live deployment:** https://digital-omamori-554364795398.asia-northeast1.run.app (Cloud Run, asia-northeast1 / Tokyo)
+- **Live demo:** available on request.
 - What is and isn't in this repository → [`WITHHELD.md`](./WITHHELD.md)
 
 ## What Changed in Refinement (V11 → V12)
